@@ -1,0 +1,79 @@
+[2026-04-22T14:59:12.987Z] Starting dev server with command: pnpm run dev
+[2026-04-22T14:59:13.913Z] 
+[2026-04-22T14:59:13.914Z] > ask-arkan-web@1.0.0 dev /home/ubuntu/ask-arkan-web
+[2026-04-22T14:59:13.914Z] > vite --host
+[2026-04-22T14:59:13.915Z] 
+[2026-04-22T14:59:14.604Z] 
+[2026-04-22T14:59:14.605Z] VITE v7.1.9  ready in 638 ms
+[2026-04-22T14:59:14.605Z] 
+[2026-04-22T14:59:14.605Z] ➜  Local:   http://localhost:3000/
+[2026-04-22T14:59:14.606Z] ➜  Network: http://169.254.0.21:3000/
+[2026-04-22T15:01:03.510Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-04-22T15:01:04.245Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:01:04.246Z] 5065 |    initial-value: 0;
+[2026-04-22T15:01:04.246Z] 5066 |  }
+[2026-04-22T15:01:04.247Z] 5067 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:01:04.247Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:01:04.247Z] 5068 |  :root {
+[2026-04-22T15:01:04.248Z] 5069 |    --primary: #d4af37;
+[2026-04-22T15:01:06.026Z] 11:01:06 AM [vite] (client) ✨ new dependencies optimized: @radix-ui/react-dialog
+[2026-04-22T15:01:06.027Z] 11:01:06 AM [vite] (client) ✨ optimized dependencies changed. reloading
+[2026-04-22T15:01:06.223Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:01:06.224Z] 5065 |    initial-value: 0;
+[2026-04-22T15:01:06.224Z] 5066 |  }
+[2026-04-22T15:01:06.224Z] 5067 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:01:06.225Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:01:06.225Z] 5068 |  :root {
+[2026-04-22T15:01:06.225Z] 5069 |    --primary: #d4af37;
+[2026-04-22T15:20:12.128Z] Dev server process group stopped
+[2026-04-22T15:20:12.132Z] ELIFECYCLE  Command failed.
+[2026-04-22T15:20:12.161Z] Dev server exited with code -15
+[2026-04-22T15:20:25.991Z] Starting dev server with command: NODE_ENV=development tsx watch server/_core/index.ts
+[2026-04-22T15:20:27.974Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-22T15:20:28.030Z] Dev server process group stopped
+[2026-04-22T15:20:28.309Z] Dev server exited with code -15
+[2026-04-22T15:20:31.076Z] Starting dev server with command: NODE_ENV=development tsx watch server/_core/index.ts
+[2026-04-22T15:20:32.843Z] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-22T15:20:33.104Z] 11:20:33 AM [vite] (client) Re-optimizing dependencies because lockfile has changed
+[2026-04-22T15:20:33.156Z] Server running on http://localhost:3000/
+[2026-04-22T15:20:35.855Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-04-22T15:20:36.653Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:20:36.654Z] 5314 |    initial-value: 0;
+[2026-04-22T15:20:36.654Z] 5315 |  }
+[2026-04-22T15:20:36.654Z] 5316 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:20:36.655Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:20:36.655Z] 5317 |  :root {
+[2026-04-22T15:20:36.655Z] 5318 |    --primary: #d4af37;
+[2026-04-22T15:20:57.391Z] 11:20:57 AM [vite] (client) hmr update /src/pages/Home.tsx, /src/index.css
+[2026-04-22T15:20:57.548Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:20:57.549Z] 5314 |    initial-value: 0;
+[2026-04-22T15:20:57.549Z] 5315 |  }
+[2026-04-22T15:20:57.549Z] 5316 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:20:57.550Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:20:57.550Z] 5317 |  :root {
+[2026-04-22T15:20:57.550Z] 5318 |    --primary: #d4af37;
+[2026-04-22T15:21:07.277Z] 11:21:07 AM [tsx] change in ./server/_core/storageProxy.ts Restarting...
+[2026-04-22T15:21:08.977Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-22T15:21:09.246Z] Server running on http://localhost:3000/
+[2026-04-22T15:21:11.294Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-04-22T15:21:12.044Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:21:12.045Z] 5314 |    initial-value: 0;
+[2026-04-22T15:21:12.046Z] 5315 |  }
+[2026-04-22T15:21:12.046Z] 5316 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:21:12.046Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:21:12.047Z] 5317 |  :root {
+[2026-04-22T15:21:12.047Z] 5318 |    --primary: #d4af37;
+[2026-04-22T15:21:15.122Z] 11:21:15 AM [tsx] change in ./server/_core/storageProxy.ts Restarting...
+[2026-04-22T15:21:16.719Z] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-22T15:21:16.970Z] Server running on http://localhost:3000/
+[2026-04-22T15:21:19.007Z] [baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+[2026-04-22T15:21:19.659Z] [vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+[2026-04-22T15:21:19.660Z] 5314 |    initial-value: 0;
+[2026-04-22T15:21:19.660Z] 5315 |  }
+[2026-04-22T15:21:19.661Z] 5316 |  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;700&display=swap');
+[2026-04-22T15:21:19.662Z] |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[2026-04-22T15:21:19.662Z] 5317 |  :root {
+[2026-04-22T15:21:19.662Z] 5318 |    --primary: #d4af37;
+[2026-04-22T15:22:30.126Z] [Auth] Missing session cookie
+[2026-04-22T15:42:48.281Z] [Auth] Missing session cookie
+[2026-04-22T15:42:58.819Z] [Auth] Missing session cookie
